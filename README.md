@@ -6,12 +6,12 @@ I'm looking for a **paid, six-month internship** in backend, full-stack or appli
 
 ## Selected projects
 
-### [AttackGraph AI](https://github.com/RachitNaman/attackGraph-ai)
+### [AttackGraph AI](https://github.com/RachitNaman/attackGraph-ai) · [live demo](https://attack-graph-ai.vercel.app)
 A cybersecurity project that combines graph traversal, vector retrieval and LLM-based explanations to explore attack paths and remediation ideas.
 
 - Python and FastAPI backend with Neo4j and Qdrant
 - LangChain, LangGraph and Gemini integration
-- Next.js dashboard for exploring a sample attack graph
+- Next.js dashboard for exploring a sample attack graph, with a click-through demo that traces attack paths in the browser
 
 ### [Resume Matcher](https://github.com/RachitNaman/resume-matcher)
 A resume-to-job-description matching app with explainable scoring and candidate ranking.
